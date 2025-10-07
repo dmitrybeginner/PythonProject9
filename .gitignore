@@ -1,0 +1,12 @@
+# PyCharm
+.idea/
+
+# Caches
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Configuration
+database.ini
